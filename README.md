@@ -119,7 +119,4 @@ node app.js help
 📫 GitHub: [https://github.com/SinyTractor](https://github.com/SinyTractor)
 
 ---
-
-## 📜 Лицензия
-
 Проект создан в учебных целях. Идея взята с сайта: [https://roadmap.sh/projects/task-tracker]
