@@ -10,7 +10,7 @@ Task Tracker CLI — это консольное приложение на **Nod
 
 ```bash
 # Клонируем репозиторий
-git clone https://github.com/yourusername/task-tracker-cli.git
+git clone git clone https://github.com/SinyTractor/Task-Tracker-CLI.git
 cd task-tracker-cli
 
 # Запуск CLI-приложения:
